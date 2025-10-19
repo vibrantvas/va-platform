@@ -1,0 +1,21 @@
+{
+  "name": "va-platform",
+  "version": "0.1.0",
+  "description": "Platform connecting virtual assistants with clients",
+  "main": "server/src/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "start": "cd server && npm start",
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": ["virtual-assistant", "platform", "task-management"],
+  "author": "Ashlee McCarty <vibrantvaservices@gmail.com>",
+  "license": "MIT"
+}
